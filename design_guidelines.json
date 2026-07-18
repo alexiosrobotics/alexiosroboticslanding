@@ -1,0 +1,97 @@
+{
+  "project_name": "Alexios Robotics",
+  "theme_mode": "dark",
+  "colors": {
+    "background": "#050505",
+    "surface": "#0C0C0C",
+    "surface_glass": "rgba(12, 12, 12, 0.75)",
+    "primary_accent": "#FF3B30",
+    "text_primary": "#F5F5F5",
+    "text_secondary": "#888888",
+    "border_subtle": "#1A1A1A",
+    "border_focus": "#333333"
+  },
+  "typography": {
+    "headings": "Chivo",
+    "body": "IBM Plex Sans",
+    "mono": "IBM Plex Mono",
+    "rules": [
+      "Use tracking-tighter for H1 and H2. Headings must feel heavy and authoritative.",
+      "Use tracking-[0.2em] uppercase for overlines and data points.",
+      "Never use Inter for headings. Use Chivo (or Cabinet Grotesk if preferred by availability)."
+    ]
+  },
+  "visual_enhancers": {
+    "surfaces": [
+      "Grid Borders: Expose the skeleton. Use border-collapse and border-r border-b border-[#1A1A1A] to create a highly technical, blueprint-like layout.",
+      "Crystal Glass: For header and sticky elements, use bg-[#0C0C0C]/75 with backdrop-blur-xl, saturate-150, and a 1px top/bottom border-[#333333]. Never use fully transparent backgrounds for headers."
+    ],
+    "textures": "Include a fixed, pointer-events-none noise/grain overlay across the entire site to eliminate digital flatness and create a tactile, premium feel."
+  },
+  "grids_and_layouts": {
+    "spacing_scale": "Use generous spacing. p-8, p-12, p-24, p-32. Containers with borders must have internal padding to prevent collision.",
+    "bento_grid": "Use Mode A 'Tetris' Grid for capabilities. Asymmetrical spans (col-span-8, col-span-4). Never perfect symmetry. Leave some grid cells completely empty to serve as negative space."
+  },
+  "motion_and_interactions": {
+    "scroll": "Mandatory: Use `lenis` for smooth momentum scrolling. It provides premium weight and inertia.",
+    "reveals": "Hero typography must use Framer Motion for a signature line-by-line masked reveal (animate y: from 100% to 0% with an overflow-hidden wrapper).",
+    "parallax": "Use Framer Motion's useScroll to create a subtle vertical parallax on the main hero image (the Boston Dynamics Spot).",
+    "hover": "Hover states should trigger micro-interactions: slight unblur, border color shifts from #1A1A1A to #FF3B30, or text color brightening."
+  },
+  "accessibility": {
+    "contrast": "Ensure text over images has a dark gradient scrim (bg-gradient-to-t from-black/80 to-transparent) or text-shadow. Do not flatly dim the entire image.",
+    "testing": "All interactive elements, form inputs, and key text MUST have a `data-testid` attribute."
+  },
+  "media_and_images": [
+    {
+      "url": "https://images.unsplash.com/photo-1696258687323-495eb76047ca?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwyfHxib3N0b24lMjBkeW5hbWljcyUyMHJvYm90JTIwZG9nfGVufDB8fHx8MTc4NDQwNTczNXww&ixlib=rb-4.1.0&q=85",
+      "description": "Boston Dynamics Spot Robot in dark garage",
+      "category": "Hero Section - Primary Product Image. Must have spotlight treatment and parallax motion."
+    },
+    {
+      "url": "https://images.pexels.com/photos/34207359/pexels-photo-34207359.jpeg",
+      "description": "Yellow industrial robotic arm in action",
+      "category": "Capabilities / Manufacturing Section"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1524514587686-e2909d726e9b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODh8MHwxfHNlYXJjaHw0fHxpbmR1c3RyaWFsJTIwdGVjaG5vbG9neSUyMGRhcmt8ZW58MHx8fHwxNzg0NDA1NzM1fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Black metal gears / Precision machinery",
+      "category": "Funded Research Contracts background image"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1496247749665-49cf5b1022e9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODh8MHwxfHNlYXJjaHwxfHxpbmR1c3RyaWFsJTIwdGVjaG5vbG9neSUyMGRhcmt8ZW58MHx8fHwxNzg0NDA1NzM1fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Interior of large industrial facility",
+      "category": "Manifesto Chapters - Accompanying imagery, ideally masked or clipped with sharp geometry."
+    }
+  ],
+  "libraries_and_commands": {
+    "motion": "framer-motion",
+    "scroll": "lenis",
+    "marquee": "react-fast-marquee",
+    "icons": "yarn add @phosphor-icons/react",
+    "components": "shadcn/ui for forms, tabs, inputs; sonner for toasts"
+  },
+  "section_by_section": {
+    "1_header": "Fixed top, z-50. bg-[#0C0C0C]/75 with backdrop-blur-xl and bottom border-[#1A1A1A]. Includes Logo (left), links (center), and CTA button (right) in accent color.",
+    "2_hero": "Massive, aggressive kinetic typography ('ALEXIOS'). Masked line-by-line reveal on load. Next to or behind it, feature the Boston Dynamics Spot image with a subtle vertical parallax tied to scroll position.",
+    "3_marquee": "A slow, continuous editorial marquee band below the hero. Content: 'DoW TOPICS // FUNDED RESEARCH // AUTONOMOUS PAYLOADS'. Use Mono font, wide tracking.",
+    "4_capabilities": "What We Build: A bento grid (Tetris Mode A). Highlight payloads for Spot and robotics R&D. Use stark rectangular cards (1px border, no shadow). Treat content as mostly placeholder but easily editable.",
+    "5_manifesto": "Numbered Chapters section (e.g., 01, 02, 03). Massive numbers in IBM Plex Mono. Use a sticky layout: Chapter number/title sticks on the left while body text and clipped images scroll on the right.",
+    "6_funded_research": "Highlight section tailored for government/grant funders. High-contrast visual break (perhaps a border-l-4 border-[#FF3B30]). Clearly emphasizes 'FUNDED RESEARCH CONTRACTS'.",
+    "7_contact_forms": "Inquiry form utilizing Shadcn Tabs to toggle between 'General Inquiry' and 'Engineering Contract'. Sleek, dark inputs with strict #333333 borders. Form submissions must show a Sonner toast. Include an adjacent newsletter email signup block.",
+    "8_footer": "Deep spacing (py-32). Massive 'ALEXIOS' logomark at the bottom. Grid layout for company info and links."
+  },
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "You tend to converge toward generic, 'on distribution' outputs. Avoid this: make creative, distinctive frontends that surprise and delight.",
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients.",
+    "Create depth through layered design elements with z-index hierarchy and glass-morphism.",
+    "You MUST NOT apply universal transition (e.g., transition: all). Add transitions for specific properties.",
+    "You MUST NOT center align the app container. Text should flow naturally, usually left-aligned.",
+    "NEVER use AI assistant Emoji characters like 🤖🧠💭.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "All interactive and key informational elements MUST include a data-testid attribute to facilitate robust automated testing.",
+    "Use Sonner for toasts. The component is located in /app/src/components/ui/sonner.tsx or similar path, ensure to set up correctly.",
+    "Use raw HTML/Tailwind for marketing layout sections (div, section), and Shadcn ONLY for interactive logic (Forms, Tabs, Inputs)."
+  ]
+}
