@@ -40,7 +40,11 @@ export const Header = () => {
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
           className="flex items-center gap-2 group"
         >
-          <span className="h-2 w-2 bg-[#6D7BDC] group-hover:scale-125 transition-transform duration-300" />
+          <img
+            src="/brand/icon-white.png"
+            alt="Alexios Robotics logo"
+            className="h-7 w-auto group-hover:scale-110 transition-transform duration-300"
+          />
           <span className="font-heading font-black text-lg tracking-tighter text-[#F5F5F5]">
             ALEXIOS
           </span>

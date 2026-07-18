@@ -3,8 +3,8 @@ export const Footer = () => (
     <div className="mx-auto max-w-[1500px] px-6 md:px-10">
       <div className="grid grid-cols-2 md:grid-cols-4 gap-10 pb-20">
         <div className="col-span-2 md:col-span-1">
-          <div className="flex items-center gap-2 mb-4">
-            <span className="h-2 w-2 bg-[#6D7BDC]" />
+          <div className="flex items-center gap-2.5 mb-4">
+            <img src="/brand/icon-white.png" alt="Alexios Robotics logo" className="h-7 w-auto" />
             <span className="font-heading font-black text-lg tracking-tighter">ALEXIOS</span>
           </div>
           <p className="text-sm text-[#8A90A2] leading-relaxed max-w-xs">
