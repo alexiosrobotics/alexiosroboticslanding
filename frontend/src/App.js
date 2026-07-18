@@ -36,8 +36,8 @@ function App() {
         position="bottom-right"
         toastOptions={{
           style: {
-            background: "#0C0C0C",
-            border: "1px solid #333333",
+            background: "#0D0F15",
+            border: "1px solid #3A4256",
             borderRadius: 0,
             color: "#F5F5F5",
             fontFamily: "'IBM Plex Mono', monospace",

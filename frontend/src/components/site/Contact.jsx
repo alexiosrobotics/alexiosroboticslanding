@@ -16,7 +16,7 @@ const TYPES = [
 ];
 
 const inputCls =
-  "bg-[#0C0C0C] border-[#1A1A1A] rounded-none h-12 text-[#F5F5F5] placeholder:text-[#555] focus-visible:ring-0 focus-visible:border-[#FF3B30] transition-colors duration-200";
+  "bg-[#0D0F15] border-[#1B2130] rounded-none h-12 text-[#F5F5F5] placeholder:text-[#555] focus-visible:ring-0 focus-visible:border-[#6D7BDC] transition-colors duration-200";
 
 const InquiryForm = ({ type }) => {
   const [form, setForm] = useState({ name: "", email: "", organization: "", message: "" });
@@ -67,7 +67,7 @@ const InquiryForm = ({ type }) => {
         type="submit"
         disabled={loading}
         data-testid="submit-inquiry"
-        className="group relative overflow-hidden rounded-none bg-[#FF3B30] hover:bg-[#FF3B30] h-12 px-8 w-full sm:w-auto"
+        className="group relative overflow-hidden rounded-none bg-[#6D7BDC] hover:bg-[#6D7BDC] h-12 px-8 w-full sm:w-auto"
       >
         <span className="relative z-10 flex items-center gap-2 font-mono-tech text-xs uppercase tracking-[0.2em] text-white">
           {loading ? "Sending..." : "Send Inquiry"} <Send className="h-4 w-4" />
@@ -99,13 +99,13 @@ const Newsletter = () => {
   };
 
   return (
-    <div className="bg-[#0C0C0C] border border-[#1A1A1A] p-8 md:p-10 h-full flex flex-col justify-center">
-      <Mail className="h-7 w-7 text-[#FF3B30] mb-6" strokeWidth={1.4} />
+    <div className="bg-[#0D0F15] border border-[#1B2130] p-8 md:p-10 h-full flex flex-col justify-center">
+      <Mail className="h-7 w-7 text-[#6D7BDC] mb-6" strokeWidth={1.4} />
       <p className="overline mb-3">Signal / Newsletter</p>
       <h3 className="font-heading font-bold text-2xl tracking-tight text-[#F5F5F5]">
         Follow the research.
       </h3>
-      <p className="mt-3 text-sm text-[#888888] leading-relaxed">
+      <p className="mt-3 text-sm text-[#8A90A2] leading-relaxed">
         Program updates, capability releases, and open solicitations — direct to
         your inbox.
       </p>
@@ -122,7 +122,7 @@ const Newsletter = () => {
           type="submit"
           disabled={loading}
           data-testid="newsletter-submit"
-          className="w-full rounded-none h-12 bg-transparent border border-[#333333] hover:border-[#FF3B30] text-[#F5F5F5] hover:text-[#FF3B30] font-mono-tech text-xs uppercase tracking-[0.2em] transition-colors duration-300"
+          className="w-full rounded-none h-12 bg-transparent border border-[#3A4256] hover:border-[#6D7BDC] text-[#F5F5F5] hover:text-[#6D7BDC] font-mono-tech text-xs uppercase tracking-[0.2em] transition-colors duration-300"
         >
           {loading ? "Subscribing..." : "Subscribe"}
         </Button>
@@ -135,7 +135,7 @@ export const Contact = () => (
   <section
     id="contact"
     data-testid="contact-section"
-    className="relative bg-[#050505] border-b border-[#1A1A1A]"
+    className="relative bg-[#06070B] border-b border-[#1B2130]"
   >
     <div className="mx-auto max-w-[1500px] px-6 md:px-10 py-24 md:py-32">
       <motion.div variants={fadeUp} initial="hidden" whileInView="show" viewport={viewportOnce}>
@@ -143,22 +143,22 @@ export const Contact = () => (
         <h2 className="font-heading font-black tracking-tighter text-4xl md:text-6xl leading-[0.95] max-w-3xl">
           Start an inquiry.
         </h2>
-        <p className="mt-6 text-[#888888] max-w-xl leading-relaxed">
+        <p className="mt-6 text-[#8A90A2] max-w-xl leading-relaxed">
           Reach us for anything — and especially if you have an engineering
           contract or funded research topic in mind.
         </p>
       </motion.div>
 
       <div className="mt-14 grid grid-cols-1 lg:grid-cols-12 gap-6">
-        <div className="lg:col-span-7 bg-[#050505] border border-[#1A1A1A] p-8 md:p-10">
+        <div className="lg:col-span-7 bg-[#06070B] border border-[#1B2130] p-8 md:p-10">
           <Tabs defaultValue="general">
-            <TabsList className="bg-[#0C0C0C] border border-[#1A1A1A] rounded-none p-1 mb-8 h-auto flex-wrap">
+            <TabsList className="bg-[#0D0F15] border border-[#1B2130] rounded-none p-1 mb-8 h-auto flex-wrap">
               {TYPES.map((t) => (
                 <TabsTrigger
                   key={t.key}
                   value={t.key}
                   data-testid={`tab-${t.key}`}
-                  className="rounded-none font-mono-tech text-xs uppercase tracking-[0.15em] data-[state=active]:bg-[#FF3B30] data-[state=active]:text-white text-[#888888] px-4 py-2"
+                  className="rounded-none font-mono-tech text-xs uppercase tracking-[0.15em] data-[state=active]:bg-[#6D7BDC] data-[state=active]:text-white text-[#8A90A2] px-4 py-2"
                 >
                   {t.label}
                 </TabsTrigger>

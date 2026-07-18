@@ -26,7 +26,7 @@ export const Manifesto = () => (
   <section
     id="manifesto"
     data-testid="manifesto-section"
-    className="relative bg-[#050505] border-b border-[#1A1A1A]"
+    className="relative bg-[#06070B] border-b border-[#1B2130]"
   >
     <div className="mx-auto max-w-[1500px] px-6 md:px-10 pt-24 md:pt-32 pb-16">
       <p className="overline mb-5">[ 02 ] — Operating Principles</p>
@@ -39,14 +39,14 @@ export const Manifesto = () => (
       {/* Sticky media / left */}
       <div className="lg:col-span-5">
         <div className="lg:sticky lg:top-24">
-          <div className="relative aspect-[4/5] overflow-hidden border border-[#1A1A1A]">
+          <div className="relative aspect-[4/5] overflow-hidden border border-[#1B2130]">
             <img
               src={FACILITY_IMG}
               alt="Industrial facility interior"
               className="h-full w-full object-cover grayscale"
               style={{ clipPath: "polygon(0 0, 100% 0, 100% 92%, 0 100%)" }}
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#050505]/70 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#06070B]/70 to-transparent" />
             <p className="absolute bottom-6 left-6 font-mono-tech text-[0.65rem] tracking-[0.25em] text-[#F5F5F5]">
               ALEXIOS // WORKSHOP
             </p>
@@ -64,16 +64,16 @@ export const Manifesto = () => (
             whileInView="show"
             viewport={viewportOnce}
             data-testid={`chapter-${c.n}`}
-            className="border-t border-[#1A1A1A] py-12 flex gap-6 md:gap-10"
+            className="border-t border-[#1B2130] py-12 flex gap-6 md:gap-10"
           >
-            <span className="font-mono-tech text-[#FF3B30] text-lg md:text-xl pt-2 shrink-0">
+            <span className="font-mono-tech text-[#6D7BDC] text-lg md:text-xl pt-2 shrink-0">
               {c.n}
             </span>
             <div>
               <h3 className="font-heading font-bold tracking-tight text-2xl md:text-4xl text-[#F5F5F5]">
                 {c.title}
               </h3>
-              <p className="mt-4 text-[#888888] text-base md:text-lg max-w-xl leading-relaxed">
+              <p className="mt-4 text-[#8A90A2] text-base md:text-lg max-w-xl leading-relaxed">
                 {c.body}
               </p>
             </div>

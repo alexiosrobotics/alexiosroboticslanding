@@ -1,13 +1,13 @@
 export const Footer = () => (
-  <footer data-testid="site-footer" className="relative bg-[#050505] pt-24 md:pt-32 overflow-hidden">
+  <footer data-testid="site-footer" className="relative bg-[#06070B] pt-24 md:pt-32 overflow-hidden">
     <div className="mx-auto max-w-[1500px] px-6 md:px-10">
       <div className="grid grid-cols-2 md:grid-cols-4 gap-10 pb-20">
         <div className="col-span-2 md:col-span-1">
           <div className="flex items-center gap-2 mb-4">
-            <span className="h-2 w-2 bg-[#FF3B30]" />
+            <span className="h-2 w-2 bg-[#6D7BDC]" />
             <span className="font-heading font-black text-lg tracking-tighter">ALEXIOS</span>
           </div>
-          <p className="text-sm text-[#888888] leading-relaxed max-w-xs">
+          <p className="text-sm text-[#8A90A2] leading-relaxed max-w-xs">
             Autonomous payloads and field robotics for industrial and government
             partners.
           </p>
@@ -23,7 +23,7 @@ export const Footer = () => (
             <ul className="space-y-3">
               {col.items.map((it) => (
                 <li key={it}>
-                  <span className="text-sm text-[#888888] hover:text-[#F5F5F5] transition-colors duration-200 cursor-default">
+                  <span className="text-sm text-[#8A90A2] hover:text-[#F5F5F5] transition-colors duration-200 cursor-default">
                     {it}
                   </span>
                 </li>
@@ -33,7 +33,7 @@ export const Footer = () => (
         ))}
       </div>
 
-      <div className="flex flex-col md:flex-row justify-between gap-4 border-t border-[#1A1A1A] py-8">
+      <div className="flex flex-col md:flex-row justify-between gap-4 border-t border-[#1B2130] py-8">
         <p className="font-mono-tech text-[0.65rem] tracking-[0.25em] text-[#666]">
           © {new Date().getFullYear()} ALEXIOS ROBOTICS — ALL SYSTEMS OPERATIONAL
         </p>
@@ -44,7 +44,7 @@ export const Footer = () => (
     </div>
 
     <div className="select-none pointer-events-none leading-none -mb-[2vw]">
-      <p className="font-heading font-black tracking-tighter text-[#0F0F0F] text-[26vw] text-center whitespace-nowrap">
+      <p className="font-heading font-black tracking-tighter text-[#0D1018] text-[26vw] text-center whitespace-nowrap">
         ALEXIOS
       </p>
     </div>

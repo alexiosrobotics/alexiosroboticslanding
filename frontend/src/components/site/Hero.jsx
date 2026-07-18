@@ -33,7 +33,7 @@ export const Hero = () => {
     <section
       ref={ref}
       data-testid="hero-section"
-      className="relative min-h-screen w-full overflow-hidden border-b border-[#1A1A1A]"
+      className="relative min-h-screen w-full overflow-hidden border-b border-[#1B2130]"
     >
       {/* Background product image with parallax + spotlight */}
       <motion.div
@@ -45,22 +45,22 @@ export const Hero = () => {
           alt="Boston Dynamics Spot robot"
           className="h-full w-full object-cover object-right opacity-70"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#050505] via-[#050505]/85 to-[#050505]/20" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#050505] via-transparent to-[#050505]/60" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#06070B] via-[#06070B]/85 to-[#06070B]/20" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#06070B] via-transparent to-[#06070B]/60" />
         <div
           className="absolute inset-0"
           style={{
             background:
-              "radial-gradient(circle at 72% 42%, rgba(255,59,48,0.16), transparent 42%)",
+              "radial-gradient(circle at 72% 42%, rgba(109,123,220,0.20), transparent 42%)",
           }}
         />
       </motion.div>
 
       {/* Blueprint grid lines */}
       <div className="absolute inset-0 z-0 pointer-events-none opacity-[0.35]">
-        <div className="absolute top-0 bottom-0 left-1/4 w-px bg-[#141414]" />
-        <div className="absolute top-0 bottom-0 left-2/4 w-px bg-[#141414]" />
-        <div className="absolute top-0 bottom-0 left-3/4 w-px bg-[#141414]" />
+        <div className="absolute top-0 bottom-0 left-1/4 w-px bg-[#10131C]" />
+        <div className="absolute top-0 bottom-0 left-2/4 w-px bg-[#10131C]" />
+        <div className="absolute top-0 bottom-0 left-3/4 w-px bg-[#10131C]" />
       </div>
 
       <div className="relative z-10 mx-auto max-w-[1500px] px-6 md:px-10 min-h-screen flex flex-col justify-end pb-16 pt-32">
@@ -71,14 +71,14 @@ export const Hero = () => {
           className="overline mb-6 flex items-center gap-3"
           data-testid="hero-overline"
         >
-          <span className="h-px w-10 bg-[#FF3B30]" />
+          <span className="h-px w-10 bg-[#6D7BDC]" />
           Autonomous Payloads // Robotics R&amp;D // DoW Topics
         </motion.p>
 
         <h1 className="font-heading font-black tracking-tighter leading-[0.86] text-[#F5F5F5] text-[15vw] md:text-[10.5vw] lg:text-[9.5rem]">
           <HeadingLine i={0}>ALEXIOS</HeadingLine>
           <HeadingLine i={1}>
-            <span className="text-[#FF3B30]">ROBOTICS</span>
+            <span className="text-[#6D7BDC]">ROBOTICS</span>
           </HeadingLine>
         </h1>
 
@@ -87,7 +87,7 @@ export const Hero = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.7, duration: 0.8 }}
-            className="lg:col-span-6 text-base md:text-lg text-[#B5B5B5] max-w-xl leading-relaxed"
+            className="lg:col-span-6 text-base md:text-lg text-[#B8BECC] max-w-xl leading-relaxed"
             data-testid="hero-subtext"
           >
             We engineer autonomous payloads and field-ready robotics for
@@ -104,7 +104,7 @@ export const Hero = () => {
             <a
               href="#contact"
               data-testid="hero-cta-inquiry"
-              className="group relative overflow-hidden bg-[#FF3B30] px-7 py-4 flex items-center gap-3"
+              className="group relative overflow-hidden bg-[#6D7BDC] px-7 py-4 flex items-center gap-3"
             >
               <span className="relative z-10 font-mono-tech text-xs uppercase tracking-[0.2em] text-white">
                 Engineering Contracts
@@ -115,7 +115,7 @@ export const Hero = () => {
             <a
               href="#capabilities"
               data-testid="hero-cta-capabilities"
-              className="border border-[#333333] px-7 py-4 font-mono-tech text-xs uppercase tracking-[0.2em] text-[#F5F5F5] hover:border-[#FF3B30] hover:text-[#FF3B30] transition-colors duration-300"
+              className="border border-[#3A4256] px-7 py-4 font-mono-tech text-xs uppercase tracking-[0.2em] text-[#F5F5F5] hover:border-[#6D7BDC] hover:text-[#6D7BDC] transition-colors duration-300"
             >
               View Capabilities
             </a>
@@ -128,7 +128,7 @@ export const Hero = () => {
         <p className="font-mono-tech text-[0.65rem] tracking-[0.25em] text-[#666]">
           FIELD UNIT / SPOT-01
         </p>
-        <p className="font-mono-tech text-[0.65rem] tracking-[0.25em] text-[#FF3B30] mt-1">
+        <p className="font-mono-tech text-[0.65rem] tracking-[0.25em] text-[#6D7BDC] mt-1">
           STATUS: PAYLOAD DEV
         </p>
       </div>
