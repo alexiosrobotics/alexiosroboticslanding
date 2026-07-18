@@ -1,0 +1,40 @@
+{
+  "summary": "Post GitHub-Pages-config regression check for Alexios Robotics site. Backend (8 pytest cases) and full frontend UI + integration flows all pass on preview URL. No regressions introduced by package.json 'homepage' field, gh-pages dep, .github/workflows/deploy.yml, public/CNAME, or public/404.html.",
+  "backend_issues": {
+    "critical": [],
+    "minor": [
+      {"endpoint": "POST /api/inquiries & POST /api/newsletter", "issue": "Response serializes MongoDB id as '_id' (alias) instead of 'id'. Pydantic v2 model uses alias='_id' and FastAPI is returning by alias. Not consumed by frontend today but is inconsistent with the Inquiry/NewsletterSub model's public field name 'id'. Consider setting model_config with by_alias=False on serialization or using populate_by_name plus explicit id string."}
+    ]
+  },
+  "frontend_issues": {
+    "ui_bugs": [],
+    "integration_issues": [],
+    "design_issues": [
+      {"screen": "Landing (Lenis smooth scroll)", "issues": ["Console warning: 'Please ensure that the container has a non-static position, like relative/fixed/absolute to ensure scroll offset is calculated correctly.' — pre-existing Lenis wrapper warning, not caused by GH Pages config."]}
+    ]
+  },
+  "test_report_links": [
+    "/app/backend/tests/backend_test.py",
+    "/app/test_reports/pytest/pytest_results.xml"
+  ],
+  "action_items": [
+    "(Optional cleanup) Fix Inquiry/NewsletterSub response schema so it returns 'id' (not '_id') — cosmetic, does not affect UI.",
+    "(Optional) Add position:relative to Lenis scroll container to remove the console warning."
+  ],
+  "critical_code_review_comments": [
+    "package.json 'homepage': 'https://alexiosrobotics.com' — verified this does NOT break dev/preview because PUBLIC_URL is only injected at build time. All runtime assets still load from current origin (verified icon-navy.png loaded 1038x878 on preview).",
+    "gh-pages workflow (.github/workflows/deploy.yml), CNAME and 404.html only affect the external GitHub Pages deployment; none of them are imported at runtime — safe.",
+    "Backend server.py: model alias handling causes '_id' key in JSON response — minor inconsistency (predates this iteration)."
+  ],
+  "updated_files": [
+    "/app/backend/tests/__init__.py (new)",
+    "/app/backend/tests/backend_test.py (new pytest regression suite)"
+  ],
+  "success_rate": {"backend": "100% (8/8)", "frontend": "100% (all 6 review checks passed)"},
+  "test_credentials": "N/A — public endpoints, no auth",
+  "seed_data_creation": "Created a few TEST_ prefixed inquiries and newsletter subs (unique UUID emails) in MongoDB during automated test runs. Safe to leave; can be purged by email prefix 'test_' if desired.",
+  "retest_needed": false,
+  "main_agent_can_self_test": true,
+  "context_for_next_testing_agent": "Regression suite at /app/backend/tests/backend_test.py covers root, inquiries CRUD/validation, and newsletter signup + 409 duplicate + case-insensitive duplicate. Run with: REACT_APP_BACKEND_URL=<preview> pytest /app/backend/tests/backend_test.py -v. Frontend: use data-testids listed in review_request (tab-engineering_contract, field-name, field-email, field-org, field-message, submit-inquiry, newsletter-email, newsletter-submit, nav-*). Sonner toasts are queryable via '[data-sonner-toast]'.",
+  "rca of the issue": "No functional regression detected. The GitHub Pages deployment config (homepage in package.json, gh-pages dep, deploy workflow, CNAME, 404.html) is build-time / external-only and does not affect the running preview app. All 6 review-requested checks verified working end-to-end against https://alexios-robotics.preview.emergentagent.com."
+}
