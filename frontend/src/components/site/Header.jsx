@@ -41,7 +41,7 @@ export const Header = () => {
           className="flex items-center gap-2 group"
         >
           <img
-            src="/brand/icon-navy.png"
+            src={`${process.env.PUBLIC_URL}/brand/icon-navy.png`}
             alt="Alexios Robotics logo"
             className="h-7 w-auto group-hover:scale-110 transition-transform duration-300"
           />
