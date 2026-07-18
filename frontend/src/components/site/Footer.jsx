@@ -4,7 +4,7 @@ export const Footer = () => (
       <div className="grid grid-cols-2 md:grid-cols-4 gap-10 pb-20">
         <div className="col-span-2 md:col-span-1">
           <div className="flex items-center gap-2.5 mb-4">
-            <img src="/brand/icon-white.png" alt="Alexios Robotics logo" className="h-7 w-auto" />
+            <img src="/brand/icon-navy.png" alt="Alexios Robotics logo" className="h-7 w-auto" />
             <span className="font-heading font-black text-lg tracking-tighter">ALEXIOS</span>
           </div>
           <p className="text-sm text-[#8A90A2] leading-relaxed max-w-xs">
