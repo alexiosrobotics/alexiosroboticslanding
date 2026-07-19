@@ -122,12 +122,9 @@ const Newsletter = () => {
           type="submit"
           disabled={loading}
           data-testid="newsletter-submit"
-          className="group relative overflow-hidden w-full rounded-none h-12 bg-[#6070D8] hover:bg-[#6070D8]"
+          className="w-full rounded-none h-12 bg-transparent border border-[#3A4256] hover:border-[#6070D8] text-[#F5F5F5] hover:text-[#6070D8] font-mono-tech text-xs uppercase tracking-[0.2em] transition-colors duration-300"
         >
-          <span className="relative z-10 font-mono-tech text-xs uppercase tracking-[0.2em] text-white">
-            {loading ? "Subscribing..." : "Subscribe"}
-          </span>
-          <span className="absolute inset-0 bg-black translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-out" />
+          {loading ? "Subscribing..." : "Subscribe"}
         </Button>
       </form>
     </div>
