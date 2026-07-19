@@ -20,7 +20,7 @@ export const MarqueeBand = () => (
           <span className="font-mono-tech uppercase tracking-[0.28em] text-sm text-[#8A90A2] px-8">
             {t}
           </span>
-          <span className="h-1.5 w-1.5 rotate-45 bg-[#6D7BDC]" />
+          <span className="h-1.5 w-1.5 rotate-45 bg-[#6070D8]" />
         </span>
       ))}
     </Marquee>

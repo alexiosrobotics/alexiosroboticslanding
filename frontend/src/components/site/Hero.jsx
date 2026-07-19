@@ -71,14 +71,14 @@ export const Hero = () => {
           className="overline mb-6 flex items-center gap-3"
           data-testid="hero-overline"
         >
-          <span className="h-px w-10 bg-[#6D7BDC]" />
+          <span className="h-px w-10 bg-[#6070D8]" />
           Autonomous Payloads // Robotics R&amp;D // DoW Topics
         </motion.p>
 
         <h1 className="font-heading font-black tracking-tighter leading-[0.86] text-[#F5F5F5] text-[15vw] md:text-[10.5vw] lg:text-[9.5rem]">
           <HeadingLine i={0}>ALEXIOS</HeadingLine>
           <HeadingLine i={1}>
-            <span className="text-[#6D7BDC]">ROBOTICS</span>
+            <span className="text-[#6070D8]">ROBOTICS</span>
           </HeadingLine>
         </h1>
 
@@ -104,7 +104,7 @@ export const Hero = () => {
             <a
               href="#contact"
               data-testid="hero-cta-inquiry"
-              className="group relative overflow-hidden bg-[#6D7BDC] px-7 py-4 flex items-center gap-3"
+              className="group relative overflow-hidden bg-[#6070D8] px-7 py-4 flex items-center gap-3"
             >
               <span className="relative z-10 font-mono-tech text-xs uppercase tracking-[0.2em] text-white">
                 Engineering Contracts
@@ -115,7 +115,7 @@ export const Hero = () => {
             <a
               href="#capabilities"
               data-testid="hero-cta-capabilities"
-              className="border border-[#3A4256] px-7 py-4 font-mono-tech text-xs uppercase tracking-[0.2em] text-[#F5F5F5] hover:border-[#6D7BDC] hover:text-[#6D7BDC] transition-colors duration-300"
+              className="border border-[#3A4256] px-7 py-4 font-mono-tech text-xs uppercase tracking-[0.2em] text-[#F5F5F5] hover:border-[#6070D8] hover:text-[#6070D8] transition-colors duration-300"
             >
               View Capabilities
             </a>
@@ -128,7 +128,7 @@ export const Hero = () => {
         <p className="font-mono-tech text-[0.65rem] tracking-[0.25em] text-[#666]">
           FIELD UNIT / SPOT-01
         </p>
-        <p className="font-mono-tech text-[0.65rem] tracking-[0.25em] text-[#6D7BDC] mt-1">
+        <p className="font-mono-tech text-[0.65rem] tracking-[0.25em] text-[#6070D8] mt-1">
           STATUS: PAYLOAD DEV
         </p>
       </div>

@@ -67,12 +67,12 @@ export const Header = () => {
         <button
           data-testid="header-cta"
           onClick={() => go("#contact")}
-          className="group relative overflow-hidden border border-[#6D7BDC] px-5 py-2"
+          className="group relative overflow-hidden border border-[#6070D8] px-5 py-2"
         >
-          <span className="relative z-10 font-mono-tech text-xs uppercase tracking-[0.2em] text-[#6D7BDC] group-hover:text-white transition-colors duration-300">
+          <span className="relative z-10 font-mono-tech text-xs uppercase tracking-[0.2em] text-[#6070D8] group-hover:text-white transition-colors duration-300">
             Start Inquiry
           </span>
-          <span className="absolute inset-0 bg-[#6D7BDC] translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-out" />
+          <span className="absolute inset-0 bg-[#6070D8] translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-out" />
         </button>
       </div>
     </motion.header>

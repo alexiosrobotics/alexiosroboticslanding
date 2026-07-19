@@ -26,10 +26,10 @@ export const FundedResearch = () => (
         initial="hidden"
         whileInView="show"
         viewport={viewportOnce}
-        className="border-l-4 border-[#6D7BDC] pl-6 md:pl-10 max-w-3xl"
+        className="border-l-4 border-[#6070D8] pl-6 md:pl-10 max-w-3xl"
       >
         <p className="overline mb-6 flex items-center gap-3">
-          <FileText className="h-4 w-4 text-[#6D7BDC]" />
+          <FileText className="h-4 w-4 text-[#6070D8]" />
           Funded Research Contracts
         </p>
         <h2 className="font-heading font-black tracking-tighter text-4xl md:text-7xl leading-[0.9] text-[#F5F5F5]">
@@ -59,7 +59,7 @@ export const FundedResearch = () => (
         <a
           href="#contact"
           data-testid="research-cta"
-          className="group relative mt-12 inline-flex overflow-hidden bg-[#6D7BDC] px-8 py-4"
+          className="group relative mt-12 inline-flex overflow-hidden bg-[#6070D8] px-8 py-4"
         >
           <span className="relative z-10 font-mono-tech text-xs uppercase tracking-[0.2em] text-white">
             Discuss a Research Contract

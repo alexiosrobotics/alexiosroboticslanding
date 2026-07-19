@@ -8,24 +8,33 @@ export const Footer = () => (
             <span className="font-heading font-black text-lg tracking-tighter">ALEXIOS</span>
           </div>
           <p className="text-sm text-[#8A90A2] leading-relaxed max-w-xs">
-            Autonomous payloads and field robotics for industrial and government
-            partners.
+            Advanced robotics specializing in human safety and risk prevention.
           </p>
         </div>
 
         {[
           { h: "Company", items: ["Capabilities", "Research", "Manifesto", "Contact"] },
           { h: "Engage", items: ["Engineering Contracts", "Funded Research", "Partnerships", "Careers"] },
-          { h: "Contact", items: ["contact@alexios.robotics", "United States", "DoW Topics", "SBIR / STTR"] },
+          { h: "Contact", items: ["alexiosrobotics@gmail.com", "United States", "DoW Topics", "SBIR / STTR"] },
         ].map((col) => (
           <div key={col.h}>
             <p className="overline mb-5">{col.h}</p>
             <ul className="space-y-3">
               {col.items.map((it) => (
                 <li key={it}>
-                  <span className="text-sm text-[#8A90A2] hover:text-[#F5F5F5] transition-colors duration-200 cursor-default">
-                    {it}
-                  </span>
+                  {it.includes("@") ? (
+                    <a
+                      href={`mailto:${it}`}
+                      data-testid="footer-email"
+                      className="text-sm text-[#8A90A2] hover:text-[#6070D8] transition-colors duration-200 break-all"
+                    >
+                      {it}
+                    </a>
+                  ) : (
+                    <span className="text-sm text-[#8A90A2] hover:text-[#F5F5F5] transition-colors duration-200 cursor-default">
+                      {it}
+                    </span>
+                  )}
                 </li>
               ))}
             </ul>

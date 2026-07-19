@@ -39,7 +39,7 @@ export const Capabilities = () => (
       <Cell testid="cap-spot" className="md:col-span-8 md:row-span-2 overflow-hidden">
         <div className="relative h-full min-h-[340px] flex flex-col justify-between">
           <div className="relative z-10">
-            <Bot className="h-7 w-7 text-[#6D7BDC] mb-6" strokeWidth={1.4} />
+            <Bot className="h-7 w-7 text-[#6070D8] mb-6" strokeWidth={1.4} />
             <p className="overline mb-3">Active Program</p>
             <h3 className="font-heading font-bold text-2xl md:text-3xl tracking-tight text-[#F5F5F5] max-w-md">
               Payload development for Boston Dynamics Spot
@@ -50,14 +50,14 @@ export const Capabilities = () => (
               software.
             </p>
           </div>
-          <span className="relative z-10 mt-8 inline-flex items-center gap-2 font-mono-tech text-xs uppercase tracking-[0.2em] text-[#F5F5F5] group-hover:text-[#6D7BDC] transition-colors duration-300">
+          <span className="relative z-10 mt-8 inline-flex items-center gap-2 font-mono-tech text-xs uppercase tracking-[0.2em] text-[#F5F5F5] group-hover:text-[#6070D8] transition-colors duration-300">
             Learn more <ArrowUpRight className="h-4 w-4" />
           </span>
         </div>
       </Cell>
 
       <Cell testid="cap-autonomy" className="md:col-span-4">
-        <Radar className="h-6 w-6 text-[#6D7BDC] mb-5" strokeWidth={1.4} />
+        <Radar className="h-6 w-6 text-[#6070D8] mb-5" strokeWidth={1.4} />
         <h3 className="font-heading font-bold text-xl tracking-tight text-[#F5F5F5]">
           Field Autonomy
         </h3>
@@ -68,7 +68,7 @@ export const Capabilities = () => (
       </Cell>
 
       <Cell testid="cap-software" className="md:col-span-4">
-        <Cpu className="h-6 w-6 text-[#6D7BDC] mb-5" strokeWidth={1.4} />
+        <Cpu className="h-6 w-6 text-[#6070D8] mb-5" strokeWidth={1.4} />
         <h3 className="font-heading font-bold text-xl tracking-tight text-[#F5F5F5]">
           Control Software
         </h3>
@@ -97,7 +97,7 @@ export const Capabilities = () => (
       </Cell>
 
       <Cell testid="cap-rd" className="md:col-span-4">
-        <Wrench className="h-6 w-6 text-[#6D7BDC] mb-5" strokeWidth={1.4} />
+        <Wrench className="h-6 w-6 text-[#6070D8] mb-5" strokeWidth={1.4} />
         <h3 className="font-heading font-bold text-xl tracking-tight text-[#F5F5F5]">
           Applied R&amp;D
         </h3>

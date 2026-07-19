@@ -66,7 +66,7 @@ export const Manifesto = () => (
             data-testid={`chapter-${c.n}`}
             className="border-t border-[#1B2130] py-12 flex gap-6 md:gap-10"
           >
-            <span className="font-mono-tech text-[#6D7BDC] text-lg md:text-xl pt-2 shrink-0">
+            <span className="font-mono-tech text-[#6070D8] text-lg md:text-xl pt-2 shrink-0">
               {c.n}
             </span>
             <div>
