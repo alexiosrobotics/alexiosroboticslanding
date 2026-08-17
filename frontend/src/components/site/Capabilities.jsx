@@ -1,9 +1,6 @@
 import { motion } from "framer-motion";
 import { fadeUp, stagger, viewportOnce } from "@/lib/motion";
-import { Cpu, Bot, Radar, Wrench, ArrowUpRight } from "lucide-react";
-
-const ARM_IMG =
-  "https://images.pexels.com/photos/34207359/pexels-photo-34207359.jpeg";
+import { Cpu, Bot, Radar, Wrench, Factory, ArrowUpRight } from "lucide-react";
 
 const Cell = ({ children, className = "", testid }) => (
   <motion.div
@@ -78,22 +75,17 @@ export const Capabilities = () => (
         </p>
       </Cell>
 
-      {/* Image cell */}
-      <Cell testid="cap-manufacturing" className="md:col-span-5 overflow-hidden p-0">
-        <div className="relative h-full min-h-[240px]">
-          <img
-            src={ARM_IMG}
-            alt="Industrial robotic arm"
-            className="absolute inset-0 h-full w-full object-cover grayscale group-hover:grayscale-0 transition-[filter] duration-500"
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#06070B] via-[#06070B]/40 to-transparent" />
-          <div className="absolute bottom-8 left-8 right-8">
-            <p className="overline mb-2">Hardware Integration</p>
-            <h3 className="font-heading font-bold text-xl tracking-tight text-[#F5F5F5]">
-              Mechatronics &amp; manufacturing
-            </h3>
-          </div>
-        </div>
+      {/* Mechatronics text cell (no third-party robot imagery) */}
+      <Cell testid="cap-manufacturing" className="md:col-span-5">
+        <Factory className="h-6 w-6 text-[#6070D8] mb-5" strokeWidth={1.4} />
+        <p className="overline mb-3">Hardware Integration</p>
+        <h3 className="font-heading font-bold text-xl tracking-tight text-[#F5F5F5]">
+          Mechatronics &amp; manufacturing
+        </h3>
+        <p className="mt-3 text-sm text-[#8A90A2] leading-relaxed max-w-md">
+          In-house mechanical design, fabrication, and integration — from
+          concept and prototype to field-ready hardware.
+        </p>
       </Cell>
 
       <Cell testid="cap-rd" className="md:col-span-4">

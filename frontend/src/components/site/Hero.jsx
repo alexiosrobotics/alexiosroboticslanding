@@ -3,9 +3,6 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { ArrowDownRight } from "lucide-react";
 import { maskReveal } from "@/lib/motion";
 
-const HERO_IMG =
-  "https://images.unsplash.com/photo-1696258687323-495eb76047ca?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwyfHxib3N0b24lMjBkeW5hbWljcyUyMHJvYm90JTIwZG9nfGVufDB8fHx8MTc4NDQwNTczNXww&ixlib=rb-4.1.0&q=85";
-
 const HeadingLine = ({ children, i }) => (
   <span className="block overflow-hidden">
     <motion.span
@@ -26,35 +23,45 @@ export const Hero = () => {
     target: ref,
     offset: ["start start", "end start"],
   });
-  const imgY = useTransform(scrollYProgress, [0, 1], ["0%", "22%"]);
-  const imgScale = useTransform(scrollYProgress, [0, 1], [1, 1.12]);
+  const markY = useTransform(scrollYProgress, [0, 1], ["0%", "18%"]);
+  const markScale = useTransform(scrollYProgress, [0, 1], [1, 1.08]);
 
   return (
     <section
       ref={ref}
       data-testid="hero-section"
-      className="relative min-h-screen w-full overflow-hidden border-b border-[#1B2130]"
+      className="relative min-h-screen w-full overflow-hidden border-b border-[#1B2130] bg-[#06070B]"
     >
-      {/* Background product image with parallax + spotlight */}
-      <motion.div
-        style={{ y: imgY, scale: imgScale }}
-        className="absolute inset-0 z-0"
-      >
-        <img
-          src={HERO_IMG}
-          alt="Boston Dynamics Spot robot"
-          className="h-full w-full object-cover object-right opacity-70"
-        />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#06070B] via-[#06070B]/85 to-[#06070B]/20" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#06070B] via-transparent to-[#06070B]/60" />
+      {/* Atmospheric background — no third-party robot imagery */}
+      <div className="absolute inset-0 z-0">
+        {/* Deep navy radial anchor from the brand mark */}
         <div
           className="absolute inset-0"
           style={{
             background:
-              "radial-gradient(circle at 72% 42%, rgba(109,123,220,0.20), transparent 42%)",
+              "radial-gradient(ellipse at 72% 45%, rgba(50,62,118,0.45), transparent 55%)",
           }}
         />
-      </motion.div>
+        {/* Accent glow for depth + focus */}
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              "radial-gradient(circle at 78% 40%, rgba(96,112,216,0.18), transparent 40%)",
+          }}
+        />
+        {/* Bottom vignette so headline reads crisply */}
+        <div className="absolute inset-0 bg-gradient-to-t from-[#06070B] via-transparent to-[#06070B]/30" />
+      </div>
+
+      {/* Oversized brand-mark watermark with subtle parallax */}
+      <motion.img
+        src={`${process.env.PUBLIC_URL}/brand/icon-navy.png`}
+        alt=""
+        aria-hidden="true"
+        style={{ y: markY, scale: markScale }}
+        className="pointer-events-none select-none absolute top-1/2 right-[-6vw] -translate-y-1/2 z-0 w-[68vw] max-w-[900px] opacity-[0.12]"
+      />
 
       {/* Blueprint grid lines */}
       <div className="absolute inset-0 z-0 pointer-events-none opacity-[0.35]">
@@ -126,7 +133,7 @@ export const Hero = () => {
       {/* corner HUD label */}
       <div className="absolute right-6 top-24 z-10 hidden lg:block text-right">
         <p className="font-mono-tech text-[0.65rem] tracking-[0.25em] text-[#666]">
-          FIELD UNIT / SPOT-01
+          FIELD UNIT / A-01
         </p>
         <p className="font-mono-tech text-[0.65rem] tracking-[0.25em] text-[#6070D8] mt-1">
           STATUS: PAYLOAD DEV
